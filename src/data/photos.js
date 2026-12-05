@@ -71,12 +71,12 @@ export const albums = [
     place: 'Great Wall',
     date: 'May 2026',
     photos: [
-      greatWall('wall-no-ppl', 7008, 4672, 'An empty stretch of the Great Wall leading toward the mountains'),
-      greatWall('dsc01053', 7008, 4672, 'The Great Wall winding over a green ridge, with visitors on the steps below'),
+      // Two symmetric rows: the empty pathway centered on top; below, 1053 large between the verticals
       greatWall('dsc00956', 7008, 4672, 'Watchtowers on a distant ridge above layers of hazy blue mountains'),
-      greatWall('stretching-wall-no-ppl', 4672, 7008, 'The Great Wall winding across forested ridges beyond the battlements'),
+      greatWall('wall-no-ppl', 7008, 4672, 'An empty stretch of the Great Wall leading toward the mountains'),
       greatWall('dsc01077', 7008, 4672, 'The Great Wall running along a ridge under a wide sky, with visitors on the wall'),
-      greatWall('dsc00765', 7008, 4672, 'Rocky green ridges stretching into the distance from the Great Wall'),
+      greatWall('stretching-wall-no-ppl', 4672, 7008, 'The Great Wall winding across forested ridges beyond the battlements'),
+      greatWall('dsc01053', 7008, 4672, 'The Great Wall winding over a green ridge, with visitors on the steps below'),
       greatWall('dsc00808', 4672, 7008, 'Green mountains framed by an arched window in a Great Wall watchtower'),
     ],
   },
