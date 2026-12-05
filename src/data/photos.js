@@ -17,6 +17,8 @@ const yosemite = inDir('yosemite');
 const landsEnd = inDir('lands-end');
 const chongqing = inDir('chongqing');
 const hangzhou = inDir('hangzhou');
+const greatWall = inDir('great-wall');
+const beijing = inDir('beijing');
 
 export const albums = [
   {
@@ -63,6 +65,27 @@ export const albums = [
       hangzhou('dsc02606', 7008, 4672, 'A rope line running across West Lake toward willow-lined causeways and hills'),
       hangzhou('dsc02443', 7008, 4672, 'A small boat in the middle of West Lake, the water split between blue and gold light'),
       hangzhou('dsc02701', 7008, 4672, "Hangzhou's skyline lit up at night, reflected in the Qiantang River"),
+    ],
+  },
+  {
+    place: 'Great Wall',
+    date: 'May 2026',
+    photos: [
+      greatWall('wall-no-ppl', 7008, 4672, 'An empty stretch of the Great Wall leading toward the mountains'),
+      greatWall('dsc01053', 7008, 4672, 'The Great Wall winding over a green ridge, with visitors on the steps below'),
+      greatWall('dsc00956', 7008, 4672, 'Watchtowers on a distant ridge above layers of hazy blue mountains'),
+      greatWall('stretching-wall-no-ppl', 4672, 7008, 'The Great Wall winding across forested ridges beyond the battlements'),
+      greatWall('dsc01077', 7008, 4672, 'The Great Wall running along a ridge under a wide sky, with visitors on the wall'),
+      greatWall('dsc00765', 7008, 4672, 'Rocky green ridges stretching into the distance from the Great Wall'),
+      greatWall('dsc00808', 4672, 7008, 'Green mountains framed by an arched window in a Great Wall watchtower'),
+    ],
+  },
+  {
+    place: 'Beijing',
+    date: 'May 2026',
+    photos: [
+      // Full width while it's the only photo here
+      beijing('dsc00744', 7008, 4672, 'Crowds with umbrellas crossing a rain-soaked temple courtyard in Beijing', { wide: true }),
     ],
   },
 ];
