@@ -16,6 +16,7 @@ const inDir = (dir) => (name, width, height, alt, extra = {}) => ({
 const yosemite = inDir('yosemite');
 const landsEnd = inDir('lands-end');
 const chongqing = inDir('chongqing');
+const hangzhou = inDir('hangzhou');
 
 export const albums = [
   {
@@ -51,6 +52,17 @@ export const albums = [
       chongqing('dsc02761', 7008, 4672, 'A lit-up tour boat on the river at night'),
       chongqing('dsc02764', 7008, 4672, 'Riverside towers lit up at night'),
       chongqing('pano', 16882, 5750, "Night panorama of Chongqing's skyline along the river", { wide: true }),
+    ],
+  },
+  {
+    place: 'Hangzhou',
+    date: 'May 2026',
+    photos: [
+      hangzhou('dsc02418', 7008, 4672, 'A pavilion bridge on West Lake between stands of trees, with hills behind'),
+      hangzhou('dsc02626', 4672, 7008, 'A lone bench on a lakeside path under a tree, with misty hills across West Lake'),
+      hangzhou('dsc02606', 7008, 4672, 'A rope line running across West Lake toward willow-lined causeways and hills'),
+      hangzhou('dsc02443', 7008, 4672, 'A small boat in the middle of West Lake, the water split between blue and gold light'),
+      hangzhou('dsc02701', 7008, 4672, "Hangzhou's skyline lit up at night, reflected in the Qiantang River"),
     ],
   },
 ];
