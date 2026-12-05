@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { albums } from '../data/photos';
+import { AlbumNav } from '../components/AlbumNav';
 
 const GAP = 12;
 const ROW_HEIGHT = 300; // tallest a row gets; rows shrink to fit the width exactly
@@ -236,6 +237,7 @@ const Lightbox = ({ photo, onClose }) => {
 export const Photography = () => {
   const [open, setOpen] = useState(null);
   const close = useCallback(() => setOpen(null), []); // stable, so the lightbox keeps its zoom
+  const albumRefs = useRef([]);
 
   useEffect(() => {
     if (!open) return;
@@ -245,10 +247,11 @@ export const Photography = () => {
   }, [open]);
 
   return (
-    <section className="page wide">
+    <section className="page wide with-nav">
       <h2>Photography</h2>
-      {albums.map((album) => (
-        <div key={album.place + album.date} className="album">
+      <AlbumNav albums={albums} sections={albumRefs} />
+      {albums.map((album, i) => (
+        <div key={album.place + album.date} className="album" ref={(el) => { albumRefs.current[i] = el; }}>
           <h3 className="album-head">
             {album.place} <span className="album-date">{album.date}</span>
           </h3>
