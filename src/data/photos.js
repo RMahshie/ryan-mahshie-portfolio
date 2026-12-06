@@ -72,11 +72,10 @@ export const albums = [
     place: 'Shanghai',
     date: 'May 2026',
     photos: [
-      // Five verticals in one row with 2208 in the exact middle, then the panorama
+      // Four verticals in one row, skylines at the ends, then the panorama
       shanghai('dsc02321', 4672, 7008, 'The Oriental Pearl Tower and Lujiazui towers across the Huangpu River'),
       shanghai('dsc02273', 4672, 7008, 'A street of brick and glass buildings leading to the Oriental Pearl Tower in the haze'),
       shanghai('dsc02208', 4672, 7008, 'The Nanpu Bridge tower rising between trees above a garden sign and beds of red begonias'),
-      shanghai('dsc02227', 4672, 7008, 'Looking up at the underside of the Nanpu Bridge and one of its towers'),
       shanghai('dsc02290', 4672, 7008, 'Shanghai Tower and the Shanghai World Financial Center above the Pudong skyline'),
       shanghai('river-pano', 19907, 5811, 'Panorama of the Huangpu River and the Pudong skyline, framed by curving riverside railings', { wide: true }),
     ],
