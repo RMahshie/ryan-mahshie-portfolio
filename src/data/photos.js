@@ -17,6 +17,7 @@ const yosemite = inDir('yosemite');
 const landsEnd = inDir('lands-end');
 const chongqing = inDir('chongqing');
 const hangzhou = inDir('hangzhou');
+const shanghai = inDir('shanghai');
 const greatWall = inDir('great-wall');
 const beijing = inDir('beijing');
 
@@ -65,6 +66,19 @@ export const albums = [
       hangzhou('dsc02606', 7008, 4672, 'A rope line running across West Lake toward willow-lined causeways and hills'),
       hangzhou('dsc02443', 7008, 4672, 'A small boat in the middle of West Lake, the water split between blue and gold light'),
       hangzhou('dsc02701', 7008, 4672, "Hangzhou's skyline lit up at night, reflected in the Qiantang River"),
+    ],
+  },
+  {
+    place: 'Shanghai',
+    date: 'May 2026',
+    photos: [
+      // Five verticals in one row with 2208 in the exact middle, then the panorama
+      shanghai('dsc02321', 4672, 7008, 'The Oriental Pearl Tower and Lujiazui towers across the Huangpu River'),
+      shanghai('dsc02273', 4672, 7008, 'A street of brick and glass buildings leading to the Oriental Pearl Tower in the haze'),
+      shanghai('dsc02208', 4672, 7008, 'The Nanpu Bridge tower rising between trees above a garden sign and beds of red begonias'),
+      shanghai('dsc02227', 4672, 7008, 'Looking up at the underside of the Nanpu Bridge and one of its towers'),
+      shanghai('dsc02290', 4672, 7008, 'Shanghai Tower and the Shanghai World Financial Center above the Pudong skyline'),
+      shanghai('river-pano', 19907, 5811, 'Panorama of the Huangpu River and the Pudong skyline, framed by curving riverside railings', { wide: true }),
     ],
   },
   {
