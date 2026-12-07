@@ -21,6 +21,7 @@ const hangzhou = inDir('hangzhou');
 const shanghai = inDir('shanghai');
 const greatWall = inDir('great-wall');
 const beijing = inDir('beijing');
+const forbiddenCity = inDir('forbidden-city');
 
 export const albums = [
   {
@@ -127,6 +128,25 @@ export const albums = [
       beijing('dsc02052', 7008, 4672, 'The Seventeen-Arch Bridge across Kunming Lake'),
       beijing('dsc02123', 4672, 7008, 'Crowds crossing the Seventeen-Arch Bridge, with a pagoda in the distance'),
       beijing('dsc02162', 4672, 7008, 'A pavilion and dock on the lake below a hilltop pagoda and mountains'),
+    ],
+  },
+  {
+    place: 'Forbidden City',
+    date: 'May 2026',
+    photos: [
+      // Symmetric rows: the corner tower centered, then three verticals between the hall and
+      // the throne room, then the details
+      forbiddenCity('dsc01361', 7008, 4672, 'Guardian figures along the upturned corner of a yellow-tiled roof against the sky'),
+      forbiddenCity('dsc01531', 4672, 7008, 'A corner tower of the Forbidden City rising above green trees'),
+      forbiddenCity('dsc01330', 7008, 4672, 'A glazed tile medallion of green vines and orange flowers on a red wall'),
+      forbiddenCity('dsc01236', 7008, 4672, 'A yellow-roofed hall above layered white marble terraces'),
+      forbiddenCity('dsc01395', 4672, 7008, 'A red studded door set into a rock grotto'),
+      forbiddenCity('dsc01212', 4672, 7008, 'A marble walkway leading across a crowded courtyard to a great hall'),
+      forbiddenCity('dsc01357', 4672, 7008, 'A bronze crane statue in front of a yellow-tiled roof'),
+      forbiddenCity('dsc01250', 7008, 4672, 'A throne room seen between red pillars, with calligraphy panels on either side'),
+      forbiddenCity('dsc01368', 7008, 4672, 'Ornate bronze fittings on a red lattice door'),
+      forbiddenCity('dsc01350', 7008, 4672, 'A palace-shaped ice cream held up in front of a hall and a crowd'),
+      forbiddenCity('dsc01476', 7008, 4672, 'Orange, white and yellow koi swimming in green water'),
     ],
   },
 ];
