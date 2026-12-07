@@ -16,6 +16,7 @@ const inDir = (dir) => (name, width, height, alt, extra = {}) => ({
 const yosemite = inDir('yosemite');
 const landsEnd = inDir('lands-end');
 const zhangjiajie = inDir('zhangjiajie');
+const zhangjiajieCanyon = inDir('zhangjiajie-canyon');
 const chongqing = inDir('chongqing');
 const hangzhou = inDir('hangzhou');
 const shanghai = inDir('shanghai');
@@ -65,6 +66,18 @@ export const albums = [
       zhangjiajie('dsc03171', 7008, 4672, 'Sunlit green ridges rolling toward distant mountains'),
       zhangjiajie('dsc03133', 7008, 4672, 'Small turtles sunning themselves on the back of a stone turtle in a pond'),
       zhangjiajie('dsc03187', 7008, 4672, 'A fluffy white dog standing in the sun outside a row of vending machines'),
+    ],
+  },
+  {
+    place: 'Zhangjiajie Grand Canyon',
+    date: 'May 2026',
+    photos: [
+      // The canyon panorama full width (cropped to drop the bridge cables), then a symmetric
+      // row: the glass bridge and the side view of it, with the waterfall between
+      zhangjiajieCanyon('pano', 9409, 5454, 'The Zhangjiajie Grand Canyon from the glass bridge, a green river winding between sheer cliffs, with a sightseeing elevator on the right', { wide: true }),
+      zhangjiajieCanyon('dsc02842', 7008, 4672, 'Looking down the length of the glass bridge, its cables converging over the canyon'),
+      zhangjiajieCanyon('dsc02987', 4672, 7008, 'A waterfall pouring under a canyon walkway, with the glass bridge far above'),
+      zhangjiajieCanyon('dsc02935', 7008, 4672, 'The glass bridge spanning the canyon between forested cliffs'),
     ],
   },
   {
