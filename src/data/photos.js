@@ -15,6 +15,7 @@ const inDir = (dir) => (name, width, height, alt, extra = {}) => ({
 });
 const yosemite = inDir('yosemite');
 const landsEnd = inDir('lands-end');
+const zhangjiajie = inDir('zhangjiajie');
 const chongqing = inDir('chongqing');
 const hangzhou = inDir('hangzhou');
 const shanghai = inDir('shanghai');
@@ -45,6 +46,24 @@ export const albums = [
       landsEnd('dsc03946', 4672, 7008, 'Waves breaking around rocks below Lands End'),
       landsEnd('dsc03948', 4672, 7008, 'Golden Gate Bridge through cypress trees'),
       landsEnd('dsc03963', 7008, 4672, 'Birds flying past the Golden Gate Bridge'),
+    ],
+  },
+  {
+    place: 'Zhangjiajie',
+    date: 'May 2026',
+    photos: [
+      // 3279 centered large between the two pillar verticals, then the panorama, then 3307
+      // centered between 3244 and 3171. 3307's full file is the HDR original (its gain map
+      // kept), so it brightens on HDR screens once it loads; the other two sizes are standard.
+      zhangjiajie('dsc03082', 4672, 7008, 'A lone sandstone pillar topped with trees rising out of a green gorge'),
+      zhangjiajie('dsc03279', 7008, 4672, 'Backlit sandstone pillars in layers of haze, with light rays and a pine branch in the corner'),
+      zhangjiajie('dsc03122', 4672, 7008, 'Sandstone pillars between a tree-covered cliff and a sheer rock face'),
+      zhangjiajie('pano', 16862, 5811, 'Panorama of sandstone pillars and forested ridges under a cloudy sky', { wide: true }),
+      zhangjiajie('dsc03244', 7008, 4672, 'Hazy rows of sandstone pillars beyond the corner of a tiled temple roof'),
+      zhangjiajie('dsc03307', 4605, 6907, 'Sandstone pillars in evening haze below a pine branch, with the sun at the edge of the sky'),
+      zhangjiajie('dsc03171', 7008, 4672, 'Sunlit green ridges rolling toward distant mountains'),
+      zhangjiajie('dsc03133', 7008, 4672, 'Small turtles sunning themselves on the back of a stone turtle in a pond'),
+      zhangjiajie('dsc03187', 7008, 4672, 'A fluffy white dog standing in the sun outside a row of vending machines'),
     ],
   },
   {
