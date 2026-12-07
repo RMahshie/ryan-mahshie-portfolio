@@ -23,6 +23,7 @@ const shanghai = inDir('shanghai');
 const greatWall = inDir('great-wall');
 const beijing = inDir('beijing');
 const forbiddenCity = inDir('forbidden-city');
+const zoo = inDir('zoo');
 
 export const albums = [
   {
@@ -160,6 +161,19 @@ export const albums = [
       forbiddenCity('dsc01368', 7008, 4672, 'Ornate bronze fittings on a red lattice door'),
       forbiddenCity('dsc01350', 7008, 4672, 'A palace-shaped ice cream held up in front of a hall and a crowd'),
       forbiddenCity('dsc01476', 7008, 4672, 'Orange, white and yellow koi swimming in green water'),
+    ],
+  },
+  {
+    place: 'Zoo',
+    date: 'April 2026',
+    photos: [
+      // The meerkat centered on top, Silver centered below
+      zoo('frog', 7008, 4672, 'A tiny blue poison dart frog in a haze of soft focus beside a hollow log'),
+      zoo('standing-look-at-me', 4672, 7008, 'A meerkat standing upright on a log, staring straight at the camera'),
+      zoo('croc', 7008, 4672, "A crocodile's eye and scaly back just above the water"),
+      zoo('bird-on-water', 7008, 4672, 'A black-necked stilt wading in shallow water beside its reflection'),
+      zoo('silver', 7008, 4672, 'A long-haired grey cat sitting on a wooden floor, looking at the camera'),
+      zoo('tiny-things-huddled', 7008, 4672, 'Cotton-top tamarins huddled together in a wooden box'),
     ],
   },
 ];
