@@ -13,8 +13,10 @@ const inDir = (dir) => (name, width, height, alt, extra = {}) => ({
   alt,
   ...extra,
 });
+const ucsb = inDir('ucsb');
 const yosemite = inDir('yosemite');
 const landsEnd = inDir('lands-end');
+const seattle = inDir('seattle');
 const zhangjiajie = inDir('zhangjiajie');
 const zhangjiajieCanyon = inDir('zhangjiajie-canyon');
 const chongqing = inDir('chongqing');
@@ -26,6 +28,14 @@ const forbiddenCity = inDir('forbidden-city');
 const zoo = inDir('zoo');
 
 export const albums = [
+  {
+    place: 'UCSB',
+    date: 'November 2026',
+    photos: [
+      ucsb('dsc04953', 7008, 4672, 'A rocky headland running toward coastal mountains above the Pacific'),
+      ucsb('dsc04950', 7008, 4672, 'A rock in the sea below a sunlit horizon, with coastal scrub in front'),
+    ],
+  },
   {
     place: 'Yosemite',
     date: 'October 2026',
@@ -49,6 +59,19 @@ export const albums = [
       landsEnd('dsc03946', 4672, 7008, 'Waves breaking around rocks below Lands End'),
       landsEnd('dsc03948', 4672, 7008, 'Golden Gate Bridge through cypress trees'),
       landsEnd('dsc03963', 7008, 4672, 'Birds flying past the Golden Gate Bridge'),
+    ],
+  },
+  {
+    place: 'Seattle',
+    date: 'Summer 2026',
+    photos: [
+      // The Space Needle centered between Discovery Park and Lake Union, then the lighthouse
+      // and Snow Lake larger below
+      seattle('dsc03426', 7008, 4672, 'Puget Sound framed between two trees at Discovery Park'),
+      seattle('dsc03391', 4672, 7008, 'The Space Needle above the marinas of Lake Union'),
+      seattle('dsc03394', 7008, 4672, 'The Seattle skyline across Lake Union, with a speedboat and a sailboat'),
+      seattle('dsc03452', 7008, 4672, 'The West Point lighthouse at Discovery Park under big summer clouds'),
+      seattle('dsc03563', 7008, 4672, 'Stone cairns on the shore of Snow Lake below misty, forested peaks'),
     ],
   },
   {
