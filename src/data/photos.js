@@ -13,6 +13,7 @@ const inDir = (dir) => (name, width, height, alt, extra = {}) => ({
   alt,
   ...extra,
 });
+const twinPeaks = inDir('twin-peaks');
 const ucsb = inDir('ucsb');
 const yosemite = inDir('yosemite');
 const landsEnd = inDir('lands-end');
@@ -28,6 +29,13 @@ const forbiddenCity = inDir('forbidden-city');
 const zoo = inDir('zoo');
 
 export const albums = [
+  {
+    place: 'Twin Peaks',
+    date: 'December 2026',
+    photos: [
+      twinPeaks('pano', 31658, 4060, 'Panorama of San Francisco from Twin Peaks before sunset, from the Golden Gate Bridge to the Bay, with Market Street leading downtown', { wide: true }),
+    ],
+  },
   {
     place: 'UCSB',
     date: 'November 2026',
